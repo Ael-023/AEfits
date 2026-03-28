@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AEfits</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #111;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: red;
+}
+
+nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* VIDEO */
+video {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* PRIJZEN */
+.pricing {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo"><span>AE</span>fits</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#training">Training</a>
+        <a href="#prijzen">Prijzen</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Verbeter je conditie. Beheers je techniek.</h1>
+    <p>Privé kickboks- en bokstraining gericht op echte resultaten.</p>
+    <p><b>Beperkte plekken beschikbaar – start vandaag</b></p>
+
+    <a class="btn" href="#contact">Start nu</a>
+    <a class="btn" href="#contact">Contact</a>
+</section>
+
+<section id="training" class="section">
+    <h2>Training</h2>
+    <p>1-op-1 training • Duo training • 30 minuten intensieve sessies</p>
+</section>
+
+<section class="section">
+    <h2>Training in actie</h2>
+
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<section class="section">
+    <h2>Resultaten</h2>
+    <p>Betere conditie • Sterker lichaam • Strakkere techniek • Meer zelfvertrouwen</p>
+</section>
+
+<section id="prijzen" class="section">
+    <h2>Prijzen</h2>
+
+    <div class="pricing">
+        <div class="card">
+            <h3>1 persoon</h3>
+            <p>€3,50 / 30 min</p>
+        </div>
+
+        <div class="card">
+            <h3>2 personen</h3>
+            <p>€5 / 30 min</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Snap: aefits</p>
+    <p>Instagram: aefitsss</p>
+    <p>Telefoon: 0639467480</p>
+</section>
+
+</body>
+</html>
